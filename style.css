@@ -149,6 +149,7 @@ section + section { margin-top: 38px; }
 .milestones .icon { color: var(--link); }
 .milestones [href="#award"] { color: var(--gold); }
 .milestones em { display: inline-block; }
+.milestones .months { white-space: nowrap; }
 
 /* Publications */
 article { padding-block: 18px; }
