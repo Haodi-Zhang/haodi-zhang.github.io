@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haodi Zhang | Robotics &amp; Control</title>
+  <meta name="description" content="Haodi Zhang is a dual Ph.D. student at PolyU and SEU studying robot learning, model predictive control, and disturbance rejection control.">
+  <link rel="icon" href="assets/hz.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/source-serif-4-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* Storage can be unavailable when opening the file directly. */ }
+  </script>
+  <script src="publications.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#about">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="scholar" viewBox="0 0 24 24">
+      <path d="m1 9 11-6 11 6-11 6zM5 11.5v5q7 5 14 0v-5M22 10v6"/>
+    </symbol>
+    <symbol id="orcid" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"/><path d="M7.7 10v6m0-9v.1M11 8.4v7.7h2.2a3.85 3.85 0 1 0 0-7.7z"/>
+    </symbol>
+    <symbol id="cv" viewBox="0 0 24 24">
+      <rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="8" r="2.3"/>
+      <path d="M8 14c.8-3.3 7.2-3.3 8 0M8 18h8"/>
+    </symbol>
+    <symbol id="location" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24">
+      <path d="M20.9 14.5A9.2 9.2 0 0 1 9.5 3.1a9.1 9.1 0 1 0 11.4 11.4Z"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.45 1.45m11.3 11.3 1.45 1.45M4.9 19.1l1.45-1.45m11.3-11.3 1.45-1.45"/>
+    </symbol>
+    <symbol id="award" viewBox="0 0 24 24">
+      <path d="M6.5 3h11v5c0 4-2.5 7-5.5 7s-5.5-3-5.5-7zM6.5 5H2v1c0 4 2 6 5.5 6m10-7H22v1c0 4-2 6-5.5 6M12 15v5m-4 1h8"/>
+    </symbol>
+    <symbol id="briefcase" viewBox="0 0 24 24">
+      <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0M12 13v3"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zm0 0v6h5M9 12h6m-6 4h6"/></symbol>
+    <symbol id="website" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M4 5h6v7c0 3-2 6-5 7l-1-2q3-2 3-5H4zM15 5h6v7c0 3-2 6-5 7l-1-2q3-2 3-5h-3z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5q0-2-2-2H5q-2 0-2 2v9q0 2 2 2h3"/></symbol>
+  </svg>
+
+  <div class="wrap layout">
+    <aside aria-label="Profile">
+      <img class="portrait" src="assets/MyPhoto.jpg" alt="Haodi Zhang" width="198" height="264">
+      <div class="identity">
+        <h1>Haodi Zhang</h1>
+        <p class="role">Dual Ph.D. Student</p>
+        <p class="schools">The Hong Kong Polytechnic University<br>Southeast University</p>
+      </div>
+      <ul class="contact">
+        <li class="location"><svg class="icon" aria-hidden="true"><use href="#location"/></svg>Hong Kong &amp; Nanjing</li>
+        <li><a href="mailto:220232102@seu.edu.cn" title="220232102@seu.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=WvA54HIAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0009-2824-0042"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a></li>
+        <li class="cv-links">
+          <a href="assets/cv-en.pdf" hreflang="en" aria-label="English CV"><svg class="icon" aria-hidden="true"><use href="#cv"/></svg>CV</a>
+          <span aria-hidden="true">/</span>
+          <a href="assets/cv-zh.pdf" hreflang="zh-CN" lang="zh-CN" aria-label="中文简历">简历</a>
+        </li>
+      </ul>
+      <p id="cv-status" role="status"></p>
+    </aside>
+
+    <main id="about">
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>I am a second-year dual Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a> (PolyU) and <a href="https://www.seu.edu.cn/english/">Southeast&nbsp;University</a> (SEU), advised by <a href="https://www.polyu.edu.hk/aae/people/academic-staff/prof-wen-hua-chen/">Prof.&nbsp;Wen-Hua Chen</a> and <a href="https://automation.seu.edu.cn/sjy2/main.psp">Prof.&nbsp;Jinya Su</a>, respectively. My research interests include <strong>robot learning</strong>, <strong>model predictive control</strong>, and <strong>disturbance rejection control</strong>.</p>
+        <p>I am currently interested in using dual control to balance exploration and exploitation. My goal is to help robots learn new skills and reuse existing ones more efficiently.</p>
+        <h3 id="education">Education Background</h3>
+        <ul class="education">
+          <li>
+            <div class="degree">
+              <span><strong><a href="https://www.seu.edu.cn/english/">SEU</a></strong>, B.Eng. (Honours)</span>
+              <span class="dates"><time datetime="2019-09">Sep 2019</time> – <time datetime="2023-06">Jun 2023</time></span>
+            </div>
+            <p>Chien-Shiung Wu College · Information Engineering</p>
+          </li>
+          <li>
+            <div class="degree">
+              <span><strong><a href="https://www.seu.edu.cn/english/">SEU</a></strong>, M.Sc. studies (recommended)</span>
+              <span class="dates"><time datetime="2023-09">Sep 2023</time> – <time datetime="2025-02">Feb 2025</time></span>
+            </div>
+            <p>School of Automation · Electronic and Information Engineering</p>
+            <p>Supervised by Prof. Jinya Su</p>
+          </li>
+          <li>
+            <div class="degree">
+              <span><strong><a href="https://www.polyu.edu.hk/">PolyU</a> &amp; <a href="https://www.seu.edu.cn/english/">SEU</a></strong>, Dual Ph.D.</span>
+              <span class="dates"><time datetime="2025-03">Mar 2025</time> – Present</span>
+            </div>
+            <p>School of Automation, SEU · Control Theory and Control Engineering · Integrated master’s–Ph.D. programme</p>
+            <p>Supervised by Prof. Jinya Su at SEU and Prof. Wen-Hua Chen at PolyU</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="awards" aria-labelledby="awards-heading">
+        <h2 class="ruled" id="awards-heading">Awards &amp; Experience</h2>
+        <ul class="milestones">
+          <li>
+            <time datetime="2026"><svg class="icon" aria-hidden="true"><use href="#award"/></svg>2026</time>
+            <span>Our <a href="#gp-mpc" id="award-paper">paper on residual learning</a> won the <a href="https://www.sciencedirect.com/journal/control-engineering-practice/about/news/control-engineering-practice-2026-ecab-best-paper-award">2026 ECAB Best Paper Award</a> from <em>Control Engineering Practice</em>.</span>
+          </li>
+          <li>
+            <time datetime="2025"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>2025</time>
+            <span>Ph.D. Entrance Scholarship (2/70)</span>
+          </li>
+          <li>
+            <span><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg>2024–2025</span>
+            <span>Core contributor to the Networked Motor Control Project (industry collaboration)</span>
+          </li>
+          <li>
+            <span><svg class="icon" aria-hidden="true"><use href="#award"/></svg>2021–2022</span>
+            <span>RoboMaster University Championship (RMUC)<br>National Third Prize (2022) and National Second Prize (2021)</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="papers-heading">
+        <h2 class="ruled" id="papers-heading">Publications</h2>
+        <div id="papers"></div>
+        <noscript><a href="https://scholar.google.com/citations?user=WvA54HIAAAAJ&amp;hl=en">See my publications on Google Scholar</a></noscript>
+      </section>
+    </main>
+  </div>
+  <footer class="wrap">
+    <span>© 2026 Haodi Zhang</span>
+    <button class="icon-button" id="theme" aria-label="Switch to dark mode">
+      <svg class="icon" aria-hidden="true"><use href="#moon"/></svg>
+    </button>
+    <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="citation-title">
+    <div class="dialog-bar">
+      <h2 id="citation-title">BibTeX</h2>
+      <button class="icon-button" id="close" aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <pre></pre>
+    <div class="copy-bar">
+      <span role="status"></span>
+      <button id="copy-citation"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button>
+    </div>
+  </dialog>
+</body>
+</html>
