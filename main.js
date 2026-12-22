@@ -17,24 +17,6 @@ theme.addEventListener('click', () => {
   try { localStorage.setItem('theme', root.dataset.theme); } catch { /* Session only */ }
 });
 
-const cvStatus = document.querySelector('#cv-status');
-document.querySelectorAll('.cv-links a').forEach(link => {
-  link.addEventListener('click', async event => {
-    event.preventDefault();
-    cvStatus.textContent = '';
-    const chinese = link.hreflang === 'zh-CN';
-    cvStatus.lang = link.hreflang;
-    try {
-      const response = await fetch(link.href, { method: 'HEAD', cache: 'no-store' });
-      if (response.ok && response.headers.get('content-type')?.includes('application/pdf')) {
-        location.assign(link.href);
-        return;
-      }
-    } catch { /* Direct file previews may block requests to local PDFs. */ }
-    cvStatus.textContent = chinese ? '中文简历暂未提供。' : 'English CV coming soon.';
-  });
-});
-
 function bibtex(paper) {
   const family = paper.authors[0].split(' ').at(-1).toLowerCase();
   const key = family + paper.year + paper.id.replaceAll('-', '');

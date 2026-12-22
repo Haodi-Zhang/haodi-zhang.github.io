@@ -122,8 +122,6 @@ h1 { font-size: 32px; font-weight: 700; }
 .contact .icon { width: 19px; height: 19px; }
 .contact a:hover, .contact a .icon { color: var(--link); }
 .cv-links { display: flex; align-items: center; gap: 7px; color: var(--secondary); }
-#cv-status { grid-column: 1 / -1; color: var(--secondary); font-size: 13px; }
-#cv-status:empty { display: none; }
 
 /* Intro, awards and experience */
 section + section { margin-top: 38px; }
@@ -226,7 +224,6 @@ pre { font: 13px/1.6 Consolas, monospace; overflow-wrap: anywhere; white-space: 
   .role { font-size: 14px; }
   .schools { font-size: 12.5px; line-height: 1.45; }
   .contact { grid-column: 1/-1; display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; margin-top: 14px; gap: 0 10vw; font-size: 13px; }
-  #cv-status { text-align: center; }
   #about-heading, h2 { font-size: 26px; }
   #about-heading { margin-bottom: 12px; }
   section + section { margin-top: 30px; }

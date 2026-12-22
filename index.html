@@ -15,7 +15,7 @@
     } catch { /* Storage can be unavailable when opening the file directly. */ }
   </script>
   <script src="publications.js" defer></script>
-  <script src="main.js" defer></script>
+  <script src="main.js?v=2" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#about">Skip to content</a>
@@ -71,12 +71,11 @@
         <li><a href="https://scholar.google.com/citations?user=WvA54HIAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a></li>
         <li><a href="https://orcid.org/0009-0009-2824-0042"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a></li>
         <li class="cv-links">
-          <a href="assets/cv-en.pdf" hreflang="en" aria-label="English CV"><svg class="icon" aria-hidden="true"><use href="#cv"/></svg>CV</a>
+          <a href="assets/cv-en.pdf" type="application/pdf" hreflang="en" aria-label="English CV (PDF)"><svg class="icon" aria-hidden="true"><use href="#cv"/></svg>CV</a>
           <span aria-hidden="true">/</span>
-          <a href="assets/cv-zh.pdf" hreflang="zh-CN" lang="zh-CN" aria-label="中文简历">简历</a>
+          <a href="assets/cv-zh.pdf" type="application/pdf" hreflang="zh-CN" lang="zh-CN" aria-label="中文简历（PDF）">简历</a>
         </li>
       </ul>
-      <p id="cv-status" role="status"></p>
     </aside>
 
     <main id="about">
