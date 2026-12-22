@@ -150,6 +150,7 @@ section + section { margin-top: 38px; }
 .milestones [href="#award"] { color: var(--gold); }
 .milestones em { display: inline-block; }
 .milestones .months { white-space: nowrap; }
+.milestones .contest > span { display: block; text-wrap: balance; }
 
 /* Publications */
 article { padding-block: 18px; }
